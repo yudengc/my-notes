@@ -116,6 +116,11 @@
     - [DDD 领域驱动设计基础](arch/ddd-basics.md)
     - [OAuth2.0 与 JWT 认证](arch/oauth2-jwt.md)
 
+- **📊 智能问数 · 知识库设计**
+  - [问数知识库架构设计 v1.3.1](智能问数/知识库设计/问数知识库架构设计-v1.3.md)
+  - [借鉴淋雨家工作台：可借鉴与融合](智能问数/知识库设计/借鉴淋雨家工作台.md)
+  - [使用与自学习流程](智能问数/知识库设计/使用与自学习流程.md)
+
 - **🎁 工具箱 & 资源**
   - [🐛 生产环境 Bug 复盘集合](tricks/bug-reviews.md)
   - [⚡ 性能调优案例 (JVM/SQL/K8s)](tricks/performance-tuning.md)

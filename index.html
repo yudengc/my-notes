@@ -50,7 +50,7 @@
           console.error('mermaid init failed', e);
           return;
         }
-        var blocks = document.querySelectorAll('.markdown-section pre > code.language-mermaid');
+        var blocks = document.querySelectorAll('.markdown-section pre > code.lang-mermaid, .markdown-section pre > code.language-mermaid');
         if (!blocks.length) { return; }
         blocks.forEach(function (code) {
           var pre = code.parentElement;
